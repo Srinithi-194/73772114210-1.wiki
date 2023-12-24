@@ -1,5 +1,5 @@
 1:To download and install virtual box
-![Ubuntu login](https://github.com/Srinithi-194/73772114210-1/assets/147323380/8397d87e-9826-4ecb-87fa-89c51174f296)
+![VM2](https://github.com/Srinithi-194/73772114210-1/assets/147323380/f611b4af-782d-4bf4-941d-0732635d7af5)
 ![VB1](https://github.com/Srinithi-194/73772114210-1/assets/147323380/7163448d-5aa1-488a-bfca-9cbac4227093)
 
 2:To download the ubuntu in VM
